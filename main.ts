@@ -13,7 +13,7 @@ const MIN_RISE = 1.18; // price at least 18% above first sighting
 const TAKE_PROFIT = 1.65;
 const STOP_LOSS = 0.62;
 const MAX_HOLD_SLOTS = 3000;
-const MAX_ORDERS = 4;
+const MAX_ORDERS = 4; // stay well under the per-batch order cap
 
 const firstPrice = new Map<string, number>();
 const entrySlot = new Map<string, number>();
